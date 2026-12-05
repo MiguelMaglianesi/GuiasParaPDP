@@ -78,3 +78,24 @@ vuelo(AAL1803, 250, [escala(nuevaYork,0), tramo(1), escala(washington,2),tramo(3
 vuelo(BLE849, 175, [escala(paris,0), tramo(2), escala(berlin,1), tramo(3),escala(kiev,2), tramo(2), escala(moscu,4), tramo(5), escala(seul,2), tramo(3), escala(tokyo,0)]).
 vuelo(NPO556, 150, [escala(kiev,0), tramo(1), escala(moscu,3), tramo(5),escala(nuevaDelhi,6), tramo(2), escala(hongKong,4), tramo(2), escala(shanghai,5), tramo(3), escala(tokyo,0)]).
 vuelo(DSM3450, 75, [escala(santiagoDeChile,0), tramo(1), escala(buenosAires,2), tramo(7), escala(washington,4), tramo(15), escala(berlin,3), tramo(15), escala(tokyo,0)]).
+tiempoTotalVuelo(CodigoDeVuelo, TiempoTotal) :-
+    tiempoEscalas(CodigoDeVuelo, TotalEscalas),
+    tiempoVuelos(CodigoDeVuelo, TotalVuelos),
+    TiempoTotal is TotalEscalas + TotalVuelos.
+tiempoEscalas(CodigoDeVuelo, TiempoEscala) :-
+    vuelo(CodigoDeVuelo, _, TrayectoCompleto),
+    findall(Tiempo, member(escala(_, Tiempo), TrayectoCompleto), Esperas),
+    sum_list(Esperas, TotalEsperas),
+    TiempoEscala is TotalEsperas.
+tiempoVuelos(CodigoDeVuelo, TiempoVuelos) :-
+    vuelo(CodigoDeVuelo, _, TrayectoCompleto),
+    findall(Tiempo, member(tramo(Tiempo), TrayectoCompleto), Vuelos),
+    sum_list(Vuelos, TotalVuelos),
+    TiempoVuelos is TotalVuelos.
+escalaAburrida(Codigo, Escala) :-
+    vuelo(Codigo, _, TrayectoCompleto),
+    member(escala(Escala, Tiempo), TrayectoCompleto),
+    Tiempo > 3.
+ciudadesAburridas(CodigoDeVuelo, CiudadesAburridas) :-
+    findall(Ciudad, escalaAburrida(CodigoDeVuelo, Ciudad), Ciudades),
+    list_to_set(Ciudades, CiudadesAburridas).
