@@ -1,0 +1,30 @@
+{"level":"info","message":"⌛ Building environment","timeElapsed":152,"timestamp":"2026-12-11T23:03:29.059Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":108,"timestamp":"2026-12-11T23:03:29.173Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/example.wlk","timeElapsed":134,"timestamp":"2026-12-11T23:03:29.386Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":106,"timestamp":"2026-12-11T23:03:29.565Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":147,"timestamp":"2026-12-11T23:06:05.195Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":235,"timestamp":"2026-12-11T23:06:05.433Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":116,"timestamp":"2026-12-11T23:06:05.550Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/PepitaBasica.wlk","timeElapsed":219,"timestamp":"2026-12-11T23:06:05.780Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/MOSQUITO/Desktop/Carpetas generales/UTN MIGUEL/PdP/GuiasParaPDP/GuiaObjetos/Guia1/example.wlk","timestamp":"2026-12-11T23:06:05.782Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":128,"timestamp":"2026-12-11T23:06:17.584Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":120,"timestamp":"2026-12-11T23:06:26.982Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":236,"timestamp":"2026-12-11T23:07:13.709Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":166,"timestamp":"2026-12-11T23:07:14.696Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":156,"timestamp":"2026-12-11T23:07:17.314Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":106,"timestamp":"2026-12-11T23:07:18.908Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":214,"timestamp":"2026-12-11T23:07:21.477Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":109,"timestamp":"2026-12-11T23:07:21.882Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":108,"timestamp":"2026-12-11T23:07:22.279Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":131,"timestamp":"2026-12-11T23:07:22.519Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":158,"timestamp":"2026-12-11T23:07:24.122Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":103,"timestamp":"2026-12-11T23:07:25.720Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":116,"timestamp":"2026-12-11T23:07:27.160Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":141,"timestamp":"2026-12-11T23:07:28.148Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":140,"timestamp":"2026-12-11T23:07:35.146Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":121,"timestamp":"2026-12-11T23:07:37.549Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":109,"timestamp":"2026-12-11T23:07:46.012Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/testExample.wtest","timeElapsed":119,"timestamp":"2026-12-11T23:07:53.655Z"}
+{"level":"info","message":"⌛ Building environment","timeElapsed":235,"timestamp":"2026-12-11T23:08:16.856Z"}
+{"level":"info","message":"Removing diagnostics from /c:/Users/MOSQUITO/Desktop/Carpetas generales/UTN MIGUEL/PdP/GuiasParaPDP/GuiaObjetos/Guia1/README.md","timestamp":"2026-12-11T23:08:17.052Z"}
+{"level":"info","message":"⌛ Validating GuiaObjetos/Guia1/PepitaBasica.wlk","timeElapsed":249,"timestamp":"2026-12-11T23:22:34.492Z"}

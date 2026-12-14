@@ -1,4 +1,4 @@
-import example.pepita
+import PepitaBasica.pepita
 
 describe "group of tests for pepita" {
 
