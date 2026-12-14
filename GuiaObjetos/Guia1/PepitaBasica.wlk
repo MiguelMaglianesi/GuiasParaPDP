@@ -1,9 +1,10 @@
 object pepita {
-  var energy = 100
+  var julesDisponibles = 100
+  const costofijo = 10
 
-  method energy() = energy
+  method julesDisponibles() = julesDisponibles
 
-  method fly(minutes) {
-    energy = energy - minutes * 3
+  method volar(distanciaKM) {
+    julesDisponibles = julesDisponibles - (costofijo + distanciaKM)
   }
 }
