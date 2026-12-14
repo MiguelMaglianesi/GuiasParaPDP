@@ -39,7 +39,6 @@ diasLocos a b c = dispersion a b c > 100
 diasNormales :: Int -> Int -> Int -> Bool
 diasNormales a b c = not (diasParejos a b c || diasLocos a b c)
 --En una plantación de pinos, de cada árbol se conoce la altura expresada en cm. El peso de un pino se puede calcular a partir de la altura así: 3 kg x cm hasta 3 metros, 2 kg x cm arriba de los 3 metros.--
+--a) Definir la función pesoPino/1 que recibe la altura de un pino y devuelve su peso en kg.
 pesoPino :: Int -> Int
-pesoPino h 
-    | h <= 300 = 3 * h
-    | otherwise = 3 * 300 + 2 * (h - 300)
+pesoPino h = 3 * 300 + 2 * max 0 (h - 300)
