@@ -5,7 +5,7 @@ esMultiploDeTres n = mod n 3 == 0
 esMultiploDe :: Int -> Int -> Bool
 esMultiploDe n m = mod m n == 0
 -- ejercicio 3 Definir la función cubo/1, devuelve el cubo de un número.--
-cubo :: Num -> Num
+cubo :: Num a => a -> a
 cubo n = n * n * n
 -- ejercicio 4 Definir la función area/2, devuelve el área de un rectángulo a partir de su base y su altura.--
 area :: Int -> Int -> Int
@@ -14,15 +14,13 @@ area b h = b * h
 esBisiesto :: Int -> Bool
 esBisiesto anio = esMultiploDe 4 anio && (not (esMultiploDe 100 anio) || esMultiploDe 400 anio)
 -- ejercicio 6 Definir la función celsiusToFahr/1, pasa una temperatura en grados Celsius a grados Fahrenheit.--
-celsiusToFahr :: Num -> Num
+celsiusToFahr :: Num a => a -> a
 celsiusToFahr c = (c * 9 / 5) + 32
 -- ejercicio 7 Definir la función fahrToCelsius/1, la inversa de la anterior.--
-fahrToCelsius :: Num -> Num
-fahrToCelsius f 
-    |celsiusToFahr c == f = c
-    |otherwise = undefined
+fahrToCelsius :: Num a => a -> a
+fahrToCelsius f = (f - 32) * 5 / 9
 -- ejercicio 8 Definir la función haceFrioF/1, indica si una temperatura expresada en grados Fahrenheit es fría. Decimos que hace frío si la temperatura es menor a 8 grados Celsius. 
-haceFrioF :: Num -> Bool
+haceFrioF :: Num a => a -> Bool
 haceFrioF f = fahrToCelsius f < 8
 -- ejercicio 9 Definir la función mcm/2 que devuelva el mínimo común múltiplo entre dos números, de acuerdo a esta fórmula. --
 mcm :: Int -> Int -> Int
@@ -42,3 +40,9 @@ diasNormales a b c = not (diasParejos a b c || diasLocos a b c)
 --a) Definir la función pesoPino/1 que recibe la altura de un pino y devuelve su peso en kg.
 pesoPino :: Int -> Int
 pesoPino h = 3 * 300 + 2 * max 0 (h - 300)
+--b) Definir la función esPesoUtil, recibe un peso en kg y devuelve True si un pino de ese peso le sirve a la fábrica, y False en caso contrario.--
+esPesoUtil :: Int -> Bool
+esPesoUtil p = p >= 400 && p <= 1000
+--c) Definir la función sirvePino, recibe la altura de un pino y devuelve True si le sirve a la fábrica, y False en caso contrario.--
+sirvePino :: Int -> Bool
+sirvePino h = (esPesoUtil . pesoPino) h
