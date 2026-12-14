@@ -14,13 +14,13 @@ area b h = b * h
 esBisiesto :: Int -> Bool
 esBisiesto anio = esMultiploDe 4 anio && (not (esMultiploDe 100 anio) || esMultiploDe 400 anio)
 -- ejercicio 6 Definir la función celsiusToFahr/1, pasa una temperatura en grados Celsius a grados Fahrenheit.--
-celsiusToFahr :: Num a => a -> a
+celsiusToFahr :: Fractional a => a -> a
 celsiusToFahr c = (c * 9 / 5) + 32
 -- ejercicio 7 Definir la función fahrToCelsius/1, la inversa de la anterior.--
-fahrToCelsius :: Num a => a -> a
+fahrToCelsius :: Fractional a => a -> a
 fahrToCelsius f = (f - 32) * 5 / 9
 -- ejercicio 8 Definir la función haceFrioF/1, indica si una temperatura expresada en grados Fahrenheit es fría. Decimos que hace frío si la temperatura es menor a 8 grados Celsius. 
-haceFrioF :: Num a => a -> Bool
+haceFrioF :: (Fractional a, Ord a) => a -> Bool
 haceFrioF f = fahrToCelsius f < 8
 -- ejercicio 9 Definir la función mcm/2 que devuelva el mínimo común múltiplo entre dos números, de acuerdo a esta fórmula. --
 mcm :: Int -> Int -> Int
@@ -46,3 +46,10 @@ esPesoUtil p = p >= 400 && p <= 1000
 --c) Definir la función sirvePino, recibe la altura de un pino y devuelve True si le sirve a la fábrica, y False en caso contrario.--
 sirvePino :: Int -> Bool
 sirvePino h = (esPesoUtil . pesoPino) h
+--ejercicio 12 Implementar la función esCuadradoPerfecto/1, sin hacer operaciones con punto flotante.--
+esCuadradoPerfecto n = esCuadradoPerfectoAux n 0 1
+  where
+    esCuadradoPerfectoAux n suma incremento
+      | suma == n = True
+      | suma > n = False
+      | otherwise = esCuadradoPerfectoAux n (suma + incremento) (incremento + 2)
