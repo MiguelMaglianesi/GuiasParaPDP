@@ -1,0 +1,7 @@
+cradle:
+  stack:
+    - path: "./src"
+      component: "GuiaFuncional:lib"
+
+    - path: "./test"
+      component: "GuiaFuncional:test:GuiaFuncional-test"
