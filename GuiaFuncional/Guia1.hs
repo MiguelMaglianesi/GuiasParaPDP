@@ -1,3 +1,10 @@
+{-# LANGUAGE NoImplicitPrelude #-}
+{-# LANGUAGE RebindableSyntax #-}
+{-# LANGUAGE FlexibleContexts #-}
+
+import PdePreludat
+
+type Num = Number
 -- ejercicio 1 crear la funcion es esMultiploDeTres/1 que recibe un numero y devuelve un bool--
 esMultiploDeTres :: Int -> Bool
 esMultiploDeTres n = mod n 3 == 0
