@@ -22,9 +22,18 @@ triple = (*3)
 esNumeroPositivo :: Num -> Bool
 esNumeroPositivo = (>0)
 --Composición de funciones--
---Resolver la función del ejercicio 2 de la guía anterior esMultiploDe/2, utilizando aplicación parcial y composición.--
+--Ejercicio 6: Resolver la función del ejercicio 2 de la guía anterior esMultiploDe/2, utilizando aplicación parcial y composición.--
 esMultiploDe :: Num -> Num -> Bool
 esMultiploDe n = (== 0) . (`mod` n)
---Resolver la función del ejercicio 5 de la guía anterior esBisiesto/1, utilizando aplicación parcial y composición.--
+--Ejercicio 7: Resolver la función del ejercicio 5 de la guía anterior esBisiesto/1, utilizando aplicación parcial y composición.--
 esBisiesto :: Num -> Bool
 esBisiesto anio = esMultiploDe 400 anio || (esMultiploDe 4 anio && (not . esMultiploDe 100) anio)
+--Ejercicio 8: Resolver la función inversaRaizCuadrada/1, que da un número n devolver la inversa su raíz cuadrada.--
+inversaRaizCuadrada :: Num -> Num
+inversaRaizCuadrada = inversa . sqrt
+--Ejercicio 9: Definir una función incrementMCuadradoN, que invocándola con 2 números m y n, incrementa un valor m al cuadrado de n.--
+incrementMCuadradoN :: Num -> Num -> Num
+incrementMCuadradoN m = (+m) . (^2)
+--Ejercicio 10: Definir una función esResultadoPar/2, que invocándola con número n y otro m, devuelve true si el resultado de elevar n a m es par.--
+esResultadoPar :: Num -> Num -> Bool
+esResultadoPar n = even . (n^) 
