@@ -25,7 +25,7 @@ cuentaBizarra (x, y)
 --Ejercicio 4: Representamos las notas que se sacó un alumno en dos parciales mediante un par (nota1,nota2)
 --a) Definir la función esNotaBochazo, recibe un número y devuelve True si no llega a 6, False en caso contrario. No vale usar guardas. 
 esNotaBochazo :: Num -> Bool
-esNotaBochazo nota = nota < 6
+esNotaBochazo = (< 6)
 --b) Definir la función aprobo, recibe un par e indica si una persona que se sacó esas notas aprueba. Usar esNotaBochazo.
 aprobo :: (Num, Num) -> Bool
 aprobo (nota1, nota2) = not (esNotaBochazo nota1 || esNotaBochazo nota2)

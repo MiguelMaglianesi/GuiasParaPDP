@@ -12,7 +12,7 @@ esMultiploDeTres n = mod n 3 == 0
 esMultiploDe :: Num -> Num -> Bool
 esMultiploDe n m = mod m n == 0
 -- ejercicio 3 Definir la función cubo/1, devuelve el cubo de un número.--
-cubo :: Num a => a -> a
+cubo :: Num -> Num
 cubo n = n * n * n
 -- ejercicio 4 Definir la función area/2, devuelve el área de un rectángulo a partir de su base y su altura.--
 area :: Num -> Num -> Num
